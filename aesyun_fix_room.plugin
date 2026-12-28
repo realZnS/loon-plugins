@@ -1,0 +1,9 @@
+#!name = 安e生活空户型修复
+#!desc = 当安e生活网关 HouseTypeInfo 返回空楼层时，注入 ID=255 全屋以显示全部未分房设备与场景
+#!author = Ink
+
+[Script]
+http-response ^https:\/\/www\.aesyun\.com\/serv\/csms\/api\/2\/rd$ requires-body = true, timeout = 10, tag = 安e生活注入全屋, script-path = https://raw.githubusercontent.com/realZnS/loon-plugins/main/aesyun_fix_room.js
+
+[MITM]
+hostname = www.aesyun.com
